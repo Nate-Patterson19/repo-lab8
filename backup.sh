@@ -1,5 +1,6 @@
 #!/bin/bash
 #Comment
+#"#!/bin/bash # D1: Added initial comment"
 SRC="$1"
 DEST="$2"
 
